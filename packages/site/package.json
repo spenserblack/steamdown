@@ -15,7 +15,7 @@
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
     "tslib": "^2.9.1",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "@steamdown/core": "workspace:^",
