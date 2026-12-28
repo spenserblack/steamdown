@@ -54,8 +54,8 @@ importers:
   packages/html:
     dependencies:
       escape-goat:
-        specifier: ^4.0.0
-        version: 4.0.0
+        specifier: ^5.0.0
+        version: 5.0.0
     devDependencies:
       '@steamdown/core':
         specifier: workspace:^
@@ -1001,9 +1001,9 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  escape-goat@4.0.0:
-    resolution: {integrity: sha512-2Sd4ShcWxbx6OY1IHyla/CVNwvg7XwZVoXZHcSu9w9SReNP1EzzD5T8NWKIR38fIqEns9kDWKUQTXXAmlDrdPg==}
-    engines: {node: '>=12'}
+  escape-goat@5.0.0:
+    resolution: {integrity: sha512-2wQwt5yINCIemUclrbPQX8pdVTvjYUbAlN3GQra1jXbhfeF/U/XvZMNXuvGX02zKZrSj1JIVXTMVPf0bl4hCOA==}
+    engines: {node: '>=22'}
 
   escape-string-regexp@4.0.0:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
@@ -2431,7 +2431,7 @@ snapshots:
       '@esbuild/win32-x64': 0.27.2
     optional: true
 
-  escape-goat@4.0.0: {}
+  escape-goat@5.0.0: {}
 
   escape-string-regexp@4.0.0: {}
 

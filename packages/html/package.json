@@ -28,7 +28,7 @@
     "url": "git+https://github.com/spenserblack/steamdown.git"
   },
   "dependencies": {
-    "escape-goat": "^4.0.0"
+    "escape-goat": "^5.0.0"
   },
   "devDependencies": {
     "@steamdown/core": "workspace:^"
